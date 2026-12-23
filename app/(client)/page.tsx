@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import ExperienceSection from "../components/Fragements/Experience";
-import Footer from "../components/Fragements/Footer";
 import { FaArrowRight, FaGithub } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
+import ExperienceSection from "../components/Fragements/Experience";
+import Footer from "../components/Fragements/Footer";
 
 export const metadata: Metadata = {
   title: "Fani Dev",
@@ -41,7 +41,6 @@ const SKILLS = [
 export default function Home() {
   return (
     <div className="w-full pt-28 px-6 md:px-0">
-      {/* Hero — full height di mobile, konten di tengah vertikal */}
       <section className="mx-auto max-w-3xl text-center mb-24 min-h-[calc(100svh-7rem)] flex flex-col justify-center lg:min-h-0">
         <p
           className="text-3xl md:text-4xl inline-block animate-wave"
@@ -79,7 +78,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Skills */}
       <section className="mx-auto max-w-3xl mb-24 text-center">
         <h2 className="text-2xl md:text-3xl font-bold mb-8">Tech I Use</h2>
         <div className="flex flex-wrap gap-3 justify-center">
@@ -94,12 +92,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Experience */}
       <section className="mx-auto max-w-3xl mb-24">
         <ExperienceSection variant="home" />
       </section>
 
-      {/* CTA */}
       <section className="mx-auto max-w-3xl mb-24">
         <div className="relative overflow-hidden text-center rounded-2xl border border-gray-300/80 dark:border-gray-700/80 px-6 py-14">
           <div

@@ -34,7 +34,6 @@ export const AboutView = () => {
 
   return (
     <div className="mx-auto w-full max-w-5xl px-6 lg:px-8 pt-28 pb-12 space-y-16 md:space-y-20">
-      {/* Hero: 2 kolom (7 kiri + 5 kanan) di desktop */}
       <section className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 items-start">
         <div className="lg:col-span-7 space-y-8 lg:space-y-10">
           <h1 className="font-newsreader text-4xl font-bold tracking-tight text-zinc-800 dark:text-zinc-100 sm:text-5xl">
@@ -117,7 +116,6 @@ export const AboutView = () => {
         </aside>
       </section>
 
-      {/* Full-width (12 kolom) */}
       <section className="space-y-16 md:space-y-20">
         <div>
           <h2 className="mb-6 font-newsreader text-xl font-bold lg:mb-8 lg:text-2xl">
@@ -178,13 +176,14 @@ export const AboutView = () => {
                 data-tooltip-content="TanStack"
               />
             </Marquee>
-            <Tooltip
-              id="tech-tooltip"
-              className="z-50 !bg-teal-700 !text-white !font-semibold !rounded-lg !px-4 !py-2 !text-sm dark:!bg-teal-600 shadow-xl"
-              border="1px solid rgba(255, 255, 255, 0.1)"
-              opacity={1}
-            />
           </div>
+          <Tooltip
+            id="tech-tooltip"
+            positionStrategy="fixed"
+            className="z-50 !bg-teal-700 !text-white !font-semibold !rounded-lg !px-4 !py-2 !text-sm dark:!bg-teal-600 shadow-xl"
+            border="1px solid rgba(255, 255, 255, 0.1)"
+            opacity={1}
+          />
         </div>
 
         <div id="experience" className="scroll-mt-28">
