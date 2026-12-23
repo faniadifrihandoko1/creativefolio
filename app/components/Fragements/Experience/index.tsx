@@ -23,7 +23,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     technologies: ["Next.js", "Material-UI", "TanStack Query", "Docker"],
   },
   {
-    role: "Full-Stack Frontend Engineer",
+    role: "Frontend Developer",
     company: "Super-i — PT PLN (Persero)",
     employmentType: "Freelance",
     period: "Jun 2026 – Aug 2026",
@@ -94,19 +94,22 @@ export default function ExperienceSection({
         </div>
       )}
 
-      <ol className="relative space-y-6 border-l-2 border-teal-700/25 dark:border-teal-400/25 pl-6 md:pl-8">
+      <ol className="relative space-y-8 border-l-2 border-teal-700/25 dark:border-teal-400/25 pl-6 md:pl-8">
         {items.map((exp, index) => (
-          <li key={`${exp.company}-${exp.role}-${index}`} className="relative group">
+          <li
+            key={`${exp.company}-${exp.role}-${index}`}
+            className="relative group"
+          >
             {/* Timeline dot */}
             <span
-              className="absolute -left-[33px] md:-left-[41px] top-5 flex h-4 w-4 items-center justify-center rounded-full border-2 border-teal-700 bg-bgBody dark:border-teal-400 dark:bg-slate-950 transition-transform duration-300 group-hover:scale-110"
+              className="absolute -left-[33px] md:-left-[41px] top-1.5 flex h-4 w-4 items-center justify-center rounded-full border-2 border-teal-700 bg-bgBody dark:border-teal-400 dark:bg-slate-950 transition-transform duration-300 group-hover:scale-110"
               aria-hidden
             >
               <span className="h-1.5 w-1.5 rounded-full bg-teal-700 dark:bg-teal-400" />
             </span>
 
-            {/* Card */}
-            <div className="rounded-xl border border-gray-300/80 dark:border-gray-700/80 bg-white/60 dark:bg-slate-900/70 p-5 md:p-6 shadow-sm transition-all duration-300 hover:border-teal-600/50 dark:hover:border-teal-400/40 hover:shadow-md">
+            {/* Border-only item (tanpa card/background) */}
+            <div className="border-b border-gray-300/70 dark:border-gray-700/70 pb-8 group-last:border-b-0 group-last:pb-0">
               <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                 <div>
                   <h3 className="text-base md:text-lg font-bold text-indigo-950 dark:text-amber-50 flex items-center gap-2">
@@ -138,7 +141,7 @@ export default function ExperienceSection({
                 {(exp.period || exp.location) && (
                   <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600 dark:text-gray-300 sm:flex-col sm:items-end sm:gap-1">
                     {exp.period && (
-                      <span className="inline-flex items-center rounded-full bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-3 py-1">
+                      <span className="inline-flex items-center rounded-full border border-gray-300 dark:border-gray-700 px-3 py-1">
                         {exp.period}
                       </span>
                     )}
@@ -168,7 +171,7 @@ export default function ExperienceSection({
                   {exp.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-full border border-gray-200 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 px-3 py-1 text-xs font-medium text-gray-700 dark:text-gray-200"
+                      className="rounded-full border border-gray-300 dark:border-gray-700 px-3 py-1 text-xs font-medium text-gray-700 dark:text-gray-300"
                     >
                       {tech}
                     </span>

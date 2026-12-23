@@ -8,7 +8,7 @@ import { MdEmail } from "react-icons/md";
 export const metadata: Metadata = {
   title: "Fani Dev",
   description:
-    "Portofolio Fani, seorang Frontend Developer dengan pengalaman dalam React, Next.js, TypeScript, dan UI/UX Development.",
+    "Portofolio Fani Adi Frihandoko, seorang Frontend Developer dengan pengalaman dalam React, Next.js, TypeScript, dan pengembangan aplikasi web modern.",
   keywords: [
     "Frontend Developer",
     "React Developer",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fani Dev | Frontend Developer Portfolio",
     description:
-      "Portofolio Fani, seorang Frontend Developer dengan pengalaman dalam React, Next.js, TypeScript, dan UI/UX Development.",
+      "Portofolio Fani Adi Frihandoko, seorang Frontend Developer dengan pengalaman dalam React, Next.js, TypeScript, dan pengembangan aplikasi web modern.",
     url: "https://fanidev.vercel.app/",
     siteName: "Fani Dev",
   },
@@ -52,13 +52,15 @@ export default function Home() {
         <h1 className="text-lg md:text-xl font-extrabold mt-3">
           Holla! I am Fani Adi Frihandoko,
         </h1>
-        <p className="font-extrabold text-4xl md:text-5xl lg:text-6xl mt-2">
-          [ Frontend Developer ]
+        <p className="font-extrabold text-4xl md:text-5xl lg:text-6xl mt-2 tracking-tight">
+          <span className="text-teal-700 dark:text-teal-400">[ </span>
+          Frontend Developer
+          <span className="text-teal-700 dark:text-teal-400"> ]</span>
         </p>
-        <p className="text-base md:text-lg mt-5 text-gray-700 dark:text-gray-300">
-          As a digital architect, I&apos;m ready to transform my imagination
-          into virtual worlds. Let&apos;s bring your ideas to life with
-          captivating digital experiences!
+        <p className="text-base md:text-lg mt-5 text-gray-700 dark:text-gray-300 max-w-2xl mx-auto leading-relaxed">
+          Building scalable, responsive, and high-performance web applications
+          with modern technologies — turning complex ideas into clean, intuitive
+          user experiences.
         </p>
         <div className="flex flex-wrap gap-3 mt-7 justify-center">
           <Link
@@ -99,39 +101,39 @@ export default function Home() {
 
       {/* CTA */}
       <section className="mx-auto max-w-3xl mb-24">
-        <div className="relative overflow-hidden text-center rounded-2xl px-6 py-14 bg-[#1e1b4b]">
+        <div className="relative overflow-hidden text-center rounded-2xl border border-gray-300/80 dark:border-gray-700/80 px-6 py-14">
           <div
-            className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-green-400/20 blur-3xl"
+            className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-teal-600/10 dark:bg-teal-400/10 blur-3xl"
             aria-hidden
           />
           <div
-            className="absolute -bottom-24 -left-16 w-72 h-72 rounded-full bg-blue-500/20 blur-3xl"
+            className="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-teal-600/10 dark:bg-teal-400/10 blur-3xl"
             aria-hidden
           />
           <div className="relative">
-            <p className="text-green-400 text-sm font-semibold uppercase tracking-widest mb-3">
-              Mari terhubung
+            <p className="text-teal-700 dark:text-teal-400 text-xs md:text-sm font-semibold uppercase tracking-widest mb-3">
+              Let&apos;s connect
             </p>
-            <h2 className="text-2xl md:text-4xl font-bold mb-4 text-white">
-              Tertarik kerja sama?
+            <h2 className="text-2xl md:text-4xl font-bold mb-4 text-indigo-950 dark:text-amber-50">
+              Interested in working together?
             </h2>
-            <p className="text-gray-300 mb-8 max-w-xl mx-auto">
-              Saya terbuka untuk proyek freelance, kolaborasi, atau sekadar
-              ngobrol soal teknologi. Jangan ragu untuk menghubungi saya!
+            <p className="text-gray-700 dark:text-gray-300 mb-8 max-w-xl mx-auto text-sm md:text-base leading-relaxed">
+              I&apos;m open to freelance projects, collaborations, or just a
+              friendly chat about technology. Feel free to reach out!
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               <a
                 href="mailto:faniadifrihandoko1@gmail.com"
-                className="flex items-center gap-2 px-6 py-3 bg-green-400 hover:bg-green-300 text-[#1e1b4b] rounded-lg font-semibold transition-colors shadow-lg"
+                className="flex items-center gap-2 px-6 py-3 bg-teal-700 hover:bg-teal-800 dark:bg-teal-500 dark:hover:bg-teal-400 text-white dark:text-slate-950 rounded-lg font-semibold transition-colors"
               >
                 <MdEmail size={20} />
-                Kirim Email
+                Send Email
               </a>
               <a
                 href="https://github.com/faniadifrihandoko1"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 px-6 py-3 border border-white/30 text-white rounded-lg font-medium hover:bg-white/10 transition-colors"
+                className="flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-gray-700 text-indigo-950 dark:text-amber-50 rounded-lg font-medium hover:bg-gray-200/60 dark:hover:bg-gray-800/60 transition-colors"
               >
                 <FaGithub size={20} />
                 GitHub
