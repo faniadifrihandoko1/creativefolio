@@ -17,17 +17,47 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     role: "Frontend Developer",
     company: "PT AG Indonesia",
+    period: "Feb 2025 – Present",
     description:
       "Contributing to building modern web applications with a focus on performance, scalability, and user experience.",
-    // TODO: Tambahkan detail periode, lokasi, pencapaian, & teknologi Anda di sini
-    // period: "Jan 2024 - Present",
-    // location: "Jakarta, Indonesia",
-    // employmentType: "Full-time",
-    // highlights: [
-    //   "Mengembangkan antarmuka web responsif dan reusable component.",
-    //   "Berkolaborasi dengan tim backend dan UI/UX untuk delivery fitur.",
-    // ],
-    // technologies: ["ReactJS", "NextJS", "TypeScript", "TailwindCSS"],
+    technologies: ["Next.js", "Material-UI", "TanStack Query", "Docker"],
+  },
+  {
+    role: "Full-Stack Frontend Engineer",
+    company: "Super-i — PT PLN (Persero)",
+    employmentType: "Freelance",
+    period: "Jun 2026 – Aug 2026",
+    description:
+      "Built and maintained 30+ feature modules for PT PLN (Persero)'s enterprise electrical grid management platform covering transmission (150 kV), distribution (20 kV), real-time GIS mapping, and HR operations.",
+    highlights: [
+      "Developed 30+ feature modules across 4 enterprise subsystems for PLN's transmission (150 kV) and distribution (20 kV) networks using Next.js 16, React 19, TypeScript, and TanStack Query.",
+      "Implemented real-time map streaming via Server-Sent Events (SSE) with incremental bounds accumulation, optimizing complexity from O(n²) to O(n) for large-scale datasets.",
+      "Built reusable component library including an interactive GIS map (React-Leaflet), spreadsheet editor (FortuneSheet), hierarchical tree multi-select combobox, and streaming file download manager with progress tracking.",
+      "Architected Health Index monitoring dashboards with multi-chart drill-downs, FullCalendar-based inspection scheduling, and bulk Excel/PDF import-export workflows.",
+      "Collaborated in a multi-developer team using GitHub Flow with PR-based reviews, contributing 35+ merged pull requests.",
+    ],
+    technologies: [
+      "Next.js 16",
+      "TypeScript",
+      "TanStack Query",
+      "Tailwind CSS",
+      "React-Leaflet",
+      "SSE",
+    ],
+  },
+  {
+    role: "Frontend Developer",
+    company: "PT Nizom Berkah Informasi",
+    period: "Jul 2024 – Dec 2024",
+    description:
+      "Built and maintained multiple web products, including a Point of Sale (POS) application, focused on responsive UI, reliable API integration, and fast performance.",
+    highlights: [
+      "Developed multiple web projects and products, including a Point of Sale (POS) application, using Next.js, Tailwind CSS, and Material-UI.",
+      "Collaborated closely with backend engineers to deliver smooth and reliable API integrations.",
+      "Built responsive, cross-device layouts to ensure consistent user experience across screen sizes.",
+      "Improved application performance and page load speed through clean, efficient frontend development practices.",
+    ],
+    technologies: ["Next.js", "Tailwind CSS", "Material-UI"],
   },
 ];
 
