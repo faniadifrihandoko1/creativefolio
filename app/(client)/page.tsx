@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import ExperienceSection from "../components/Fragements/Experience";
 import Footer from "../components/Fragements/Footer";
 import { FaArrowRight, FaGithub } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
@@ -89,6 +90,11 @@ export default function Home() {
             </span>
           ))}
         </div>
+      </section>
+
+      {/* Experience */}
+      <section className="mx-auto max-w-3xl mb-24">
+        <ExperienceSection variant="home" />
       </section>
 
       {/* CTA */}

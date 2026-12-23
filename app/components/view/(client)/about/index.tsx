@@ -1,5 +1,6 @@
 "use client";
 
+import ExperienceSection from "@/app/components/Fragements/Experience";
 import iconTanstackLight from "@/images/icon/icon-tanstack-black.svg";
 import iconTanstack from "@/images/icon/icon-tanstack.svg";
 import profile from "@/images/profile.png";
@@ -139,28 +140,14 @@ export const AboutView = () => {
                 />
               </div>
             </div>
-            <div className="pointer-events-auto transform-none">
-              <h2 className="mb-4 font-newsreader text-xl font-bold lg:mb-6 lg:text-2xl">
+            <div
+              id="experience"
+              className="pointer-events-auto transform-none scroll-mt-28"
+            >
+              <h2 className="mb-6 font-newsreader text-xl font-bold lg:mb-8 lg:text-2xl">
                 Where have I worked?
               </h2>
-              <div>
-                <ol className="py-4 md:py-6">
-                  <li>
-                    <div className="space-y-3">
-                      <p className="text-base font-medium text-slate-800 dark:text-slate-200">
-                        Frontend Developer at{" "}
-                        <span className="text-primary font-semibold">
-                          PT AG Indonesia
-                        </span>
-                      </p>
-                      <p className="text-sm text-slate-500 dark:text-slate-400 lg:text-base">
-                        Contributing to building modern web applications with a
-                        focus on performance, scalability, and user experience.
-                      </p>
-                    </div>
-                  </li>
-                </ol>
-              </div>
+              <ExperienceSection variant="about" />
             </div>
 
             <div className="pointer-events-auto transform-none">
